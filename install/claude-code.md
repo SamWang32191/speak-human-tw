@@ -40,10 +40,9 @@ clone 到 ~/.claude/skills/speak-human-tw
 
 **桌面 app**：點輸入框旁的 **+** → **Plugins** → **Add marketplace**，填 `SamWang32191/speak-human-tw`，再選 **Add plugin**。
 
-之後要更新，在 shell 依序執行這兩行，再重啟 Claude Code。少了第一行，Claude Code 會說已經是最新版：
+之後要更新，在 shell 執行，再重啟 Claude Code：
 
 ```bash
-claude plugin marketplace update speak-human-tw
 claude plugin update speak-human-tw@speak-human-tw
 ```
 
