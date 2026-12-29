@@ -26,6 +26,26 @@ ln -s ~/projects/speak-human-tw ~/.claude/skills/speak-human-tw
 clone 到 ~/.claude/skills/speak-human-tw
 ```
 
+## 方法四：裝成 plugin
+
+這個方法從 fork [`SamWang32191/speak-human-tw`](https://github.com/SamWang32191/speak-human-tw) 安裝，內容同步自原作者的 repo。
+
+用前三種方法裝過的話，先移除 `~/.claude/skills/speak-human-tw`，不然同一個 skill 會出現兩次。
+
+**終端機版**：在 Claude Code 裡輸入（需要 2.1.275 以上）：
+
+```
+/plugin install speak-human-tw --marketplace SamWang32191/speak-human-tw
+```
+
+**桌面 app**：點輸入框旁的「+」→「Plugins」→「Manage plugins」，從「Add plugin」選單選「Add marketplace」→「Add from a repository」，填 `SamWang32191/speak-human-tw`。加入後，再安裝清單裡的 speak-human-tw。
+
+之後要更新，在終端機執行（不是在 Claude Code 裡），再重啟 Claude Code：
+
+```bash
+claude plugin update speak-human-tw@speak-human-tw
+```
+
 ## 驗證安裝
 
 重啟 Claude Code（或開新對話），輸入：

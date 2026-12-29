@@ -1,0 +1,11 @@
+{
+  "name": "speak-human-tw",
+  "description": "說人話：繁體中文的去 AI 味改寫 skill，校正中國用語與半形標點，改稿前先列清單給你確認",
+  "author": {
+    "name": "Raymond Hou",
+    "url": "https://github.com/Raymondhou0917"
+  },
+  "homepage": "https://github.com/Raymondhou0917/speak-human-tw",
+  "repository": "https://github.com/SamWang32191/speak-human-tw",
+  "license": "MIT"
+}
