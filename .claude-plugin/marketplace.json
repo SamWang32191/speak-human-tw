@@ -1,0 +1,14 @@
+{
+  "name": "speak-human-tw",
+  "owner": {
+    "name": "SamWang32191"
+  },
+  "description": "說人話 speak-human-tw 的 Claude Code 安裝來源，內容同步自 Raymondhou0917/speak-human-tw",
+  "plugins": [
+    {
+      "name": "speak-human-tw",
+      "source": "./",
+      "description": "說人話：繁體中文的去 AI 味改寫 skill，校正中國用語與半形標點，改稿前先列清單給你確認"
+    }
+  ]
+}
